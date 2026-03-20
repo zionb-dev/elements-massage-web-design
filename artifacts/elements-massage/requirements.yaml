@@ -1,0 +1,9 @@
+packages:
+  "framer-motion": "For smooth scroll animations and section reveals"
+  "react-hook-form": "For the contact form state management"
+  "@hookform/resolvers": "For Zod validation integration"
+  "zod": "For contact form schema validation"
+
+notes:
+  - This is a frontend-only mock, standard navigation links will scroll to sections or show toasts.
+  - Form submission is mocked with a delay and toast notification.
